@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.3.0](https://github.com/jolaz-dev/goes-back/compare/v0.2.1...v0.3.0) (2026-12-07)
+
+
+### Features
+
+* makes Docker image available on GHCR ([7239c1f](https://github.com/jolaz-dev/goes-back/commit/7239c1f20de5e7875e1a019e8a24da311d61103e))
+
 ## [0.2.1](https://github.com/jolaz-dev/goes-back/compare/v0.2.0...v0.2.1) (2026-01-30)
 
 
