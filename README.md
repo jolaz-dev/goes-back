@@ -101,10 +101,12 @@ Response:
 
 ## 🧪 Getting Started
 
-If you just want to use the server, there's a [Docker image](https://hub.docker.com/r/jonathanlazaro1/goes-back) that you can use with:
+If you just want to use the server, there's a Docker image on [GitHub Container Registry](https://github.com/jolaz-dev/goes-back/pkgs/container/goes-back) that you can use with:
 ```bash
-docker run -p 8080:8080 jonathanlazaro1/goes-back
+docker run -p 8080:8080 ghcr.io/jolaz-dev/goes-back
 ```
+
+It's also available on [Docker Hub](https://hub.docker.com/r/jonathanlazaro1/goes-back) as `jonathanlazaro1/goes-back`.
 
 If you want to contribute or prefer to run it locally, follow the instructions below.
 
